@@ -6,7 +6,7 @@
 * Skeleton display() method in ascii
 * rotate() method
 * shine() method
-* Port the region coordinates
+* Port the region coordinates (done)
 * Save data as JSON
 * Load data as JSON
 
