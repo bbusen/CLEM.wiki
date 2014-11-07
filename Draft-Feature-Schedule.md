@@ -34,7 +34,4 @@
 * Exemplar humidity values calculated and loaded
 * Upper atmosphere temperature design
 
-## Not scheduled
-* Clouds design
-* evaporation() method
-* Humidity selectable to display
+Very many more features are on paper; the wiki will be kept about three releases ahead.
