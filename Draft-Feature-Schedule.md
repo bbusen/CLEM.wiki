@@ -2,7 +2,7 @@
 * Find non-proprietary platform (done)
 * Salvage MATLAB work (done)
 * Skeleton Planet object (done)
-* Skeleton User object
+* Skeleton User object (done)
 * Skeleton display() method in ascii
 * rotate() method
 * shine() method
