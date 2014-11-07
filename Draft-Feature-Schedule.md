@@ -3,7 +3,7 @@
 * Salvage MATLAB work (done)
 * Skeleton Planet object (done)
 * Skeleton User object
-* Skeletion display() method in ascii
+* Skeleton display() method in ascii
 * rotate() method
 * shine() method
 * Port the region coordinates
