@@ -1,8 +1,7 @@
 ## 0.1 Framework/Sunlight
-* Find non-proprietary platform
-* Salvage MATLAB work
-* Skeleton Planet object
-
+* Find non-proprietary platform (done)
+* Salvage MATLAB work (done)
+* Skeleton Planet object (done)
 * Skeleton User object
 * Skeletion display() method in ascii
 * rotate() method
@@ -35,6 +34,7 @@
 * Exemplar humidity values calculated and loaded
 * Upper atmosphere temperature design
 
-Clouds design
-evaporation() method
-Humidity selectable to display
+## Not scheduled
+* Clouds design
+* evaporation() method
+* Humidity selectable to display
