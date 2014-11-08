@@ -5,7 +5,7 @@
 * Skeleton User object (done)
 * Skeleton display() method in ascii
 * rotate() method
-* shine() method
+* shine() method (done)
 * Port the region coordinates (done)
 * Save data as JSON
 * Load data as JSON
