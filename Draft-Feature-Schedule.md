@@ -4,7 +4,7 @@
 * Skeleton Planet object (done)
 * Skeleton User object (done)
 * Skeleton display() method in ascii
-* rotate() method
+* rotate() method (done)
 * shine() method (done)
 * Port the region coordinates (done)
 * Save data as JSON
