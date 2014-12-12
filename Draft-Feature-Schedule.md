@@ -7,7 +7,7 @@
 * rotate() method (done)
 * shine() method (done)
 * Port the region coordinates (done)
-* Save data as JSON
+* Save data as JSON (done)
 * Load data as JSON
 
 ## 0.2 Graphics/Temperatures
