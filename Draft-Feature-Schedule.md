@@ -1,14 +1,14 @@
 ## 0.1 Framework/Sunlight
-* Find non-proprietary platform (done)
-* Salvage MATLAB work (done)
+* Find non-proprietary platform (done - Python)
+* Salvage MATLAB work (done - Google Docs)
 * Skeleton Planet object (done)
 * Skeleton User object (done)
 * Skeleton display() method in ascii (done)
 * rotate() method (done)
 * shine() method (done)
 * Port the region coordinates (done)
-* Save data as JSON (done)
-* Load data as JSON
+* Find and use Python development environment (done)
+* Prototype Github local development cycle (done)
 
 ## 0.2 Graphics/Temperatures
 * Port the per region land percentage data
@@ -33,5 +33,9 @@
 * Humidity design
 * Exemplar humidity values calculated and loaded
 * Upper atmosphere temperature design
+
+* Save data as JSON (done)
+* Load data as JSON
+
 
 Very many more features are on paper; the wiki will be kept about three releases ahead.
