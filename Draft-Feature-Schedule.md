@@ -23,20 +23,22 @@
 * One atmosphere layer with albedo, specific heat, glow()
 
 ## 0.3 Settings/Barometric Pressure
-* 12-item Settings page with (3) checkboxes implemented
+* Pause and Start buttons
+* Static snow cover with area tracking and albedo at poles
+* Display sun location
+* Upper atmosphere temperature design
 * Barometric pressure design
-* Wind design
 * Temperature-based pressures loaded
 * Barometric pressure selectable to display
+* Layer selection buttons
+* Wind design
 * Wind speed and direction selectable to display
-* Static snow cover at poles
+
+## 0.4
+* Graphic design increment I
 * Humidity design
 * Exemplar humidity values calculated and loaded
-* Upper atmosphere temperature design
-
-# Unscheduled
-* Save data as JSON (done)
-* Load data as JSON
+* 12-item Settings page with (3) checkboxes implemented
 
 
 Very many more features are on paper; the wiki will be kept about three releases ahead.
