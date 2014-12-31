@@ -1,16 +1,18 @@
-## 0.1 Framework/Sunlight
-* Find non-proprietary platform (done - Python)
-* Salvage MATLAB work (done - Google Docs)
-* Skeleton Planet object (done)
-* Skeleton User object (done)
-* Skeleton display() method in ascii (done)
-* rotate() method (done)
-* shine() method (done)
-* Port the region coordinates (done)
-* Find and use Python development environment (done)
-* Prototype Github local development cycle (done)
+## 0.1 Framework/Sunlight (done)
+* Find non-proprietary platform
+* Salvage MATLAB work
+* Skeleton Planet object
+* Skeleton User object
+* Skeleton display() method in ascii
+* rotate() method
+* shine() method
+* Port the region coordinates
+* Find and use Python development environment
+* Prototype Github local development cycle
 
-## 0.2 Graphics/Temperatures
+## 0.2 Temperatures/Graphics
+* Fix rotation (done 12/31/14)
+* Fix sunshine distribution (done 12/31/14)
 * Port the per region land percentage data
 * Port the per region example temperature data
 * Per region albedo
@@ -19,10 +21,10 @@
 * glow() method for radiative heat exchange
 * World map display (1st HTML beta)
 * Layered regions design
+
+## 0.3 Atmosphere/Barometric Pressure
 * Atmospheric layers design (55% done)
 * One atmosphere layer with albedo, specific heat, glow()
-
-## 0.3 Settings/Barometric Pressure
 * Pause and Start buttons
 * Static snow cover with area tracking and albedo at poles
 * Display sun location
@@ -31,10 +33,10 @@
 * Temperature-based pressures loaded
 * Barometric pressure selectable to display
 * Layer selection buttons
-* Wind design
-* Wind speed and direction selectable to display
 
 ## 0.4
+* Wind design
+* Wind speed and direction selectable to display
 * Graphic design Increment I
 * Humidity design
 * Exemplar humidity values calculated and loaded
