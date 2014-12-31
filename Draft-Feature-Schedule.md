@@ -17,7 +17,7 @@
 * Water albedo as function of solar azimuth
 * Specific heat data for absorption
 * glow() method for radiative heat exchange
-* World map display
+* World map display (1st HTML beta)
 * Layered regions design
 * Atmospheric layers design (55% done)
 * One atmosphere layer with albedo, specific heat, glow()
@@ -35,7 +35,7 @@
 * Wind speed and direction selectable to display
 
 ## 0.4
-* Graphic design increment I
+* Graphic design Increment I
 * Humidity design
 * Exemplar humidity values calculated and loaded
 * 12-item Settings page with (3) checkboxes implemented
