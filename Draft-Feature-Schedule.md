@@ -3,45 +3,47 @@
 * Salvage MATLAB work
 * Skeleton Planet object
 * Skeleton User object
-* Skeleton display() method in ascii
+* Skeleton display() method in ASCII
 * rotate() method
 * shine() method
 * Port the region coordinates
 * Find and use Python development environment
-* Prototype Github local development cycle
+* Prototype the Github local development cycle
 
-## 0.2 Temperatures/Graphics
+## 0.2 Bug fixes/Layers and regions/Graphics rough-out
 * Fix rotation (done 12/31/14)
 * Fix sunshine distribution (done 12/31/14)
-* Port the per region land percentage data
-* Port the per region example temperature data
+* Updated Features Roadmap (done 1/1/15)
+* Port the per region example temperature data (done locally 1/1/15)
+* Regions/layers design document
+* Port the per region land/water split data
 * Per region albedo
 * Water albedo as function of solar azimuth
 * Specific heat data for absorption
-* glow() method for radiative heat exchange
-* World map display (1st HTML beta)
-* Layered regions design
+* World map display: 1st rough HTML beta on private development server
 
-## 0.3 Atmosphere/Barometric Pressure
+## 0.3 One-layer Atmosphere
+* glow() Method for radiative heat exchange
 * Atmospheric layers design (55% done)
-* One atmosphere layer with albedo, specific heat, glow()
+* Clone temperature layer giving surface and atmosphere temperature arrays
+* One atmosphere layer with albedo, specific heat, glow(), and temperature
+* Layer selection buttons
 * Pause and Start buttons
-* Static snow cover with area tracking and albedo at poles
 * Display sun location
 * Upper atmosphere temperature design
 * Barometric pressure design
-* Temperature-based pressures loaded
-* Barometric pressure selectable to display
-* Layer selection buttons
-
-## 0.4
-* Wind design
-* Exemplar L1 wind effects to array
-* Wind speed and direction selectable to display
-* Graphic design Increment I
-* Humidity design
-* Exemplar humidity values calculated and loaded
 * 12-item Settings page with (3) checkboxes implemented
 
+## 0.4 Two-layer atmosphere/Wind
+* Temperature-based pressures loaded
+* Exemplar temperature/pressure values to upper temperature arrays
+* Barometric pressure selectable to display
+* convect() Method draft
+* Two-layer atmosphere
+* Wind design
+* L1 empty wind effects array
+* Wind speed and direction selectable to display
+* Graphic design Increment I
+* Static snow cover with area tracking and albedo at poles
 
-Very many more features are on paper; the wiki will be kept about three releases ahead.
+Further features are tracked; the wiki shows three releases ahead.
