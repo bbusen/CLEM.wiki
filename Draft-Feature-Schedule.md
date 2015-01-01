@@ -36,6 +36,7 @@
 
 ## 0.4
 * Wind design
+* Exemplar L1 wind effects to array
 * Wind speed and direction selectable to display
 * Graphic design Increment I
 * Humidity design
