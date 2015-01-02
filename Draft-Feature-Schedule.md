@@ -15,7 +15,7 @@
 * Fix sunshine distribution (done 12/31/14)
 * Updated Features Roadmap (done 1/1/15)
 * Port the per region example temperature data (done locally 1/1/15)
-* Regions/layers design
+* Regions/layers design (done 1/1/15)
 * Port the per region land/water split data
 * Per region albedo
 * Water albedo as function of solar azimuth
