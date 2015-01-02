@@ -10,21 +10,21 @@
 * Find and use Python development environment
 * Prototype the Github local development cycle
 
-## 0.2 Bug fixes/Layers and regions/Graphics rough-out
+## 0.2 Bug fixes/Layers and regions
 * Fix rotation (done 12/31/14)
 * Fix sunshine distribution (done 12/31/14)
 * Updated Features Roadmap (done 1/1/15)
 * Port the per region example temperature data (done locally 1/1/15)
-* Regions/layers design document
+* Regions/layers design
 * Port the per region land/water split data
 * Per region albedo
 * Water albedo as function of solar azimuth
 * Specific heat data for absorption
-* World map display: 1st rough HTML beta on private development server
+* Atmospheric layers design (done 1/1/15)
 
-## 0.3 One-layer Atmosphere
+## 0.3 Graphics/One-layer Atmosphere
+* World map display: 1st rough HTML beta on private development server
 * glow() Method for radiative heat exchange
-* Atmospheric layers design (55% done)
 * Clone temperature layer giving surface and atmosphere temperature arrays
 * One atmosphere layer with albedo, specific heat, glow(), and temperature
 * Layer selection buttons
