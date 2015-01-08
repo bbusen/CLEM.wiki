@@ -14,10 +14,10 @@
 * Fix rotation (done 12/31/14)
 * Fix sunshine distribution (done 12/31/14)
 * Updated Features Roadmap (done 1/1/15)
-* Port the per region example temperature data (done locally 1/1/15)
+* Port the per region example temperature data (done 1/7/15)
 * Regions/layers design (done 1/1/15)
 * Port the per region land/water split data
-* Per region albedo
+* Per region albedo (done 1/7/15)
 * Water albedo as function of solar azimuth
 * Specific heat data for absorption
 * Atmospheric layers design (done 1/1/15)
