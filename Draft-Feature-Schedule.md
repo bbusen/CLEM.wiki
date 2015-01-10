@@ -16,10 +16,10 @@
 * Updated Features Roadmap (done 1/1/15)
 * Port the per region example temperature data (done 1/7/15)
 * Regions/layers design (done 1/1/15)
-* Port the per region land/water split data
+* Port the per region land/water split data (done 1/9/15)
 * Per region albedo (done 1/7/15)
 * Water albedo as function of solar azimuth
-* Specific heat data for absorption
+* Specific heat data for absorption (15% done 1/9/15)
 * Atmospheric layers design (done 1/1/15)
 
 ## 0.3 Graphics/One-layer Atmosphere
