@@ -10,7 +10,7 @@
 * Find and use Python development environment
 * Prototype the Github local development cycle
 
-## 0.2 Bug fixes/Layers and regions(done 1/16/15)
+## 0.2 Bug fixes/Layers and regions (done 1/16/15)
 * Fix rotation
 * Fix sunshine distribution
 * Updated Features Roadmap
