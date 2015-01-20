@@ -10,17 +10,17 @@
 * Find and use Python development environment
 * Prototype the Github local development cycle
 
-## 0.2 Bug fixes/Layers and regions
-* Fix rotation (done 12/31/14)
-* Fix sunshine distribution (done 12/31/14)
-* Updated Features Roadmap (done 1/1/15)
-* Port the per region example temperature data (done 1/7/15)
-* Regions/layers design (done 1/1/15)
-* Port the per region land/water split data (done 1/9/15)
-* Per region albedo (done 1/7/15)
-* Atmospheric layers design (done 1/1/15)
-* Water albedo design (done 1/11/15)
-* Water albedo vs. azimuth values ported from graph (done 1/16/15)
+## 0.2 Bug fixes/Layers and regions(done 1/16/15)
+* Fix rotation
+* Fix sunshine distribution
+* Updated Features Roadmap
+* Port the per region example temperature data
+* Regions/layers design
+* Port the per region land/water split data
+* Per region albedo
+* Atmospheric layers design
+* Water albedo design
+* Water albedo vs. azimuth values ported from graph
 
 ## 0.3 Graphics/One-layer Atmosphere
 * Water albedo as function of solar azimuth
