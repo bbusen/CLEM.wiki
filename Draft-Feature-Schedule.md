@@ -23,9 +23,9 @@
 * Water albedo vs. azimuth values ported from graph
 
 ## 0.3 Graphics/One-layer Atmosphere
-* Water albedo as function of solar azimuth
-* Specific heat data for absorption (15% done 1/9/15)
+* Water albedo as function of solar azimuth (done 1/19/15)
 * World map display: 1st rough HTML beta on private development server
+* Specific heat data for absorption (15% done 1/9/15)
 * glow() Method for radiative heat exchange
 * Clone temperature layer giving surface and atmosphere temperature arrays
 * One atmosphere layer with albedo, specific heat, glow(), and temperature
