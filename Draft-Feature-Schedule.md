@@ -46,12 +46,15 @@
 * JSON save
 * JSON load
 
-## Further features (to be tracked)
+## 0.5 Two-layer atmosphere
 * Exemplar temperature/pressure values to upper temperature arrays
 * Barometric pressure selectable to display
 * convect() Method draft
 * Two-layer atmosphere
+* Static snow cover with area tracking and albedo at poles
 
+
+## Further features (to be tracked)
 * Regions Info Box design
 * Regions Info Box prototype
 * Region names
@@ -59,7 +62,6 @@
 * Initialize via JSON files
 
 * Graphic design Increment I
-* Static snow cover with area tracking and albedo at poles
 * Make a reference bookmark list of the Google Earth /Maps views of all regions
 
 Further features are tracked; the wiki shows three releases ahead.
