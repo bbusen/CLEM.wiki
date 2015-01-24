@@ -25,7 +25,7 @@
 ## 0.3 Web page with world map/Temperatures
 * Python-to-Web design (done 1/19/15)
 * World map display: 1st rough HTML beta on private development server (15% done 1/19/15)
-* Feature Roadmap update (50% done 1/23/15)
+* Feature Roadmap update (done 1/24/15)
 * Pause and Start buttons
 * Framework for display selection: User.display_list
 * Water albedo as function of solar azimuth (done 1/19/15)
@@ -38,11 +38,11 @@
 * Clone temperature layer giving surface and atmosphere temperature arrays
 * One atmosphere layer with albedo, specific heat, glow(), and temperature
 * Layer selection buttons
+* Feature Roadmap update
+* Graphic Design improvements
 * Upper atmosphere temperature design
 * Barometric pressure design
 * Temperature-based pressures loaded
-* 12-item Settings page with (3) checkboxes implemented
-* Display sun location
 * JSON save
 * JSON load
 
@@ -52,16 +52,10 @@
 * convect() Method draft
 * Two-layer atmosphere
 * Static snow cover with area tracking and albedo at poles
-
-
-## Further features (to be tracked)
-* Regions Info Box design
-* Regions Info Box prototype
-* Region names
-
+* Display sun location
+* 12-item Settings page with (3) checkboxes implemented
+* Simulation speed slider control
+* Performance profiling design
 * Initialize via JSON files
-
-* Graphic design Increment I
-* Make a reference bookmark list of the Google Earth /Maps views of all regions
 
 Further features are tracked; the wiki shows three releases ahead.
