@@ -38,7 +38,7 @@
 * Clone temperature layer giving surface and atmosphere temperature arrays
 * One atmosphere layer with albedo, specific heat, glow(), and temperature
 * Layer selection buttons
-* Feature Roadmap update
+* Feature Roadmap update (20% done 1/24/15)
 * Graphic Design improvements
 * Upper atmosphere temperature design
 * Barometric pressure design
