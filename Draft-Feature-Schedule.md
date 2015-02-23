@@ -24,17 +24,18 @@
 
 ## 0.3 Web page with world map/Temperatures
 * Python-to-Web design (done 1/19/15)
-* World map display: 1st rough HTML beta on private development server (70% done 2/16/15)
+* Python-to-Web Proof-of-concept (done 2/18/15)
+* World map display: 1st rough HTML beta on private development server (40% done 2/20/15)
 * Feature Roadmap update (done 1/24/15)
 * Pause and Start buttons
 * Framework for display selection: User.display_list
 * Water albedo as function of solar azimuth (done 1/19/15)
 * Enhance shine() with specific heat for temperature changes (15% done 1/9/15)
 * glow() Method for radiative heat exchange
-* Packages design
 * Interface object
 
 ## 0.4 One-layer atmosphere
+* Packages design
 * Clone temperature layer giving surface and atmosphere temperature arrays
 * One atmosphere layer with albedo, specific heat, glow(), and temperature
 * Layer selection buttons
@@ -44,9 +45,9 @@
 * Barometric pressure design
 * Temperature-based pressures loaded
 * JSON save
-* JSON load
 
 ## 0.5 Two-layer atmosphere
+* JSON load
 * Exemplar temperature/pressure values to upper temperature arrays
 * Barometric pressure selectable to display
 * convect() Method draft
@@ -56,6 +57,8 @@
 * 12-item Settings page with (3) checkboxes implemented
 * Simulation speed slider control
 * Performance profiling design
-* Initialize via JSON files
 
 Further features are tracked; the wiki shows three releases ahead.
+
+## Postponed features
+* Initialize via JSON files
