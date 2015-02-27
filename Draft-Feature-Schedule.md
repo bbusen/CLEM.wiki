@@ -25,7 +25,7 @@
 ## 0.3 Web page with world map/Temperatures
 * Python-to-Web design (done 1/19/15)
 * Python-to-Web Proof-of-concept (done 2/18/15)
-* World map display: 1st rough HTML beta on private development server (40% done 2/20/15)
+* World map display: 1st rough HTML beta on private development server (50% done 2/23/15)
 * Feature Roadmap update (done 1/24/15)
 * Pause and Start buttons
 * Framework for display selection: User.display_list
