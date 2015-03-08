@@ -29,10 +29,10 @@
 * Python-to-Web Proof-of-concept (done 2/18/15)
 * World map display: 1st rough HTML beta on private development server (done 3/3/15)
 * CSS for roughed-out sunlight display (done 3/6)
-* Data display typography design (5% done 3/6)
+* Data display typography design (25% done 3/7)
 * Longitude offset correct
 * Polar data positioning correct: colspan bug
-* Feature Roadmap update after web development (65% done 3/7/15)
+* Feature Roadmap update after web development (70% done 3/7/15)
 
 ## 0.4 Dynamic updating
 * Start Button as single-step update
@@ -67,11 +67,5 @@
 * Static snow cover with area tracking and albedo at poles
 * Display sun location
 * 12-item Settings page with (3) checkboxes implemented
-* Simulation speed slider control
-
 
 Further features are tracked; the wiki shows three releases ahead.
-## Postponed features
-* Mercator scaling of data display
-* Initialize via JSON files
-* Performance profiling design
