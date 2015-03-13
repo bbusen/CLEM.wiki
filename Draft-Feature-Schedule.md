@@ -32,10 +32,10 @@
 * Data display typography design (40% done 3/12)
 * Longitude offset correct (15% don 3/10)
 * Polar data positioning correct: colspan bug
-* Feature Roadmap update after web development (80% done 3/10)
+* Feature Roadmap update after web development (85% done 3/12)
 
 ## 0.4 Dynamic updating
-* AJAX design (60% done 3/10/15)
+* AJAX design (85% done 3/12/15)
 * AJAX Proof-of-concept
 * Roughed-out AJAX
 * Start Button as single-step update
