@@ -29,7 +29,7 @@
 * Python-to-Web Proof-of-concept (done 2/18/15)
 * World map display: 1st rough HTML beta on private development server (done 3/3/15)
 * CSS for roughed-out sunlight display (done 3/6)
-* Data display typography design (35% done 3/10)
+* Data display typography design (40% done 3/12)
 * Longitude offset correct (15% don 3/10)
 * Polar data positioning correct: colspan bug
 * Feature Roadmap update after web development (80% done 3/10)
