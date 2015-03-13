@@ -31,7 +31,7 @@
 * CSS for roughed-out sunlight display (done 3/6)
 * Data display typography design (40% done 3/12)
 * Longitude offset correct (done 3/10/15)
-* Polar data positioning correct: colspan bug
+* Polar data positioning correct: colspan bug (30% done 3/12)
 * Feature Roadmap update after web development (85% done 3/12)
 
 ## 0.4 Dynamic updating
