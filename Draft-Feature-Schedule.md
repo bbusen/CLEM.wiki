@@ -29,13 +29,13 @@
 * Python-to-Web Proof-of-concept (done 2/18/15)
 * World map display: 1st rough HTML beta on private development server (done 3/3/15)
 * CSS for roughed-out sunlight display (done 3/6/15)
-* Data display typography design (60% done 3/27)
 * Longitude offset correct (done 3/10/15)
-* Polar data positioning correct: colspan bug (55% done 3/13)
+* AJAX design (done 3/27/15)
+* Data display typography design (60% done 3/27)
 * Feature Roadmap update after web development (95% done 3/27)
 
 ## 0.4 Dynamic updating
-* AJAX design (90% done 3/13/15)
+* Polar data positioning correct: colspan bug (55% done 3/13)
 * AJAX Proof-of-concept
 * Roughed-out AJAX
 * Start Button as single-step update
