@@ -31,7 +31,7 @@
 * CSS for roughed-out sunlight display (done 3/6/15)
 * Longitude offset correct (done 3/10/15)
 * AJAX design (done 3/27/15)
-* Data display typography design (60% done 3/27)
+* Data display typography design (done 4/2/15)
 * Feature Roadmap update after web development (95% done 3/27)
 
 ## 0.4 Dynamic updating
