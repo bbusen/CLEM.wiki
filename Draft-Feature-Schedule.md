@@ -32,7 +32,7 @@
 * Longitude offset correct (done 3/10/15)
 * AJAX design (done 3/27/15)
 * Data display typography design (done 4/2/15)
-* Feature Roadmap update after web development (95% done 3/27)
+* Feature Roadmap update after web development (done 4/3/15)
 
 ## 0.4 Dynamic updating
 * Polar data positioning correct: colspan bug (55% done 3/13)
@@ -43,6 +43,7 @@
 * Interface object
 * Framework for display selection: User.display_list
 * Roughed-out data display selection
+* Feature Roadmap update (5% done 4/3)
 * Packages design
 
 ## 0.5 Temperature/One-layer atmosphere
@@ -66,6 +67,7 @@
 * Two-layer atmosphere
 * Static snow cover with area tracking and albedo at poles
 * Display sun location
+* Feature Roadmap update
 * 12-item Settings page with (3) checkboxes implemented
 
 Further features are tracked; the wiki shows three releases ahead.
