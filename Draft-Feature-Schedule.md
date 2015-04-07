@@ -22,17 +22,17 @@
 * Water albedo design
 * Water albedo vs. azimuth values ported from graph
 
-## 0.3 Web page with world map showing sunlight
-* Python-to-Web design (done 1/19/15)
-* Water albedo as function of solar azimuth (done 1/19/15)
-* Pre-Web prototype Feature Roadmap update (done 1/24/15)
-* Python-to-Web Proof-of-concept (done 2/18/15)
-* World map display: 1st rough HTML beta on private development server (done 3/3/15)
-* CSS for roughed-out sunlight display (done 3/6/15)
-* Longitude offset correct (done 3/10/15)
-* AJAX design (done 3/27/15)
-* Data display typography design (done 4/2/15)
-* Feature Roadmap update after web development (done 4/3/15)
+## 0.3 Web page with world map showing sunlight (done 4/7/15)
+* Python-to-Web design
+* Water albedo as function of solar azimuth
+* Pre-Web prototype Feature Roadmap update
+* Python-to-Web Proof-of-concept
+* World map display: 1st rough HTML beta on private development server
+* CSS for roughed-out sunlight display
+* Longitude offset correct
+* AJAX design
+* Data display typography design
+* Feature Roadmap update after web development
 
 ## 0.4 Dynamic updating
 * Polar data positioning correct: colspan bug (55% done 3/13)
@@ -43,8 +43,8 @@
 * Interface object
 * Framework for display selection: User.display_list
 * Roughed-out data display selection
-* Feature Roadmap update (5% done 4/3)
-* Packages design
+* Feature Roadmap update (10% done 4/7)
+* Packages design (10% done 4/3)
 
 ## 0.5 Temperature/One-layer atmosphere
 * Enhance shine() with specific heat for temperature changes (15% done 1/9/15)
