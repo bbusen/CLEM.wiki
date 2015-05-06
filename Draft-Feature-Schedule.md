@@ -35,7 +35,7 @@
 * Feature Roadmap update after web development
 
 ## 0.4 Dynamic updating
-* Polar data positioning correct: colspan bug (55% done 3/13)
+* Polar data positioning correct: colspan bug (done 5/5/15)
 * AJAX Proof-of-concept
 * Roughed-out AJAX
 * Start Button as single-step update
