@@ -36,14 +36,14 @@
 
 ## 0.4 Dynamic updating
 * Polar data positioning correct: colspan bug (done 5/5/15)
-* AJAX Proof-of-concept (25% done 6/17/15)
+* AJAX Proof-of-concept (35% done 6/23)
 * Roughed-out AJAX
 * Start Button as single-step update
 * Pause Button
 * Interface object
 * Framework for display selection: User.display_list
 * Roughed-out data display selection
-* Feature Roadmap update (15% done 6/24)
+* Feature Roadmap update (15% done 6/23)
 * Packages design (10% done 4/3)
 
 ## 0.5 Temperature/One-layer atmosphere
