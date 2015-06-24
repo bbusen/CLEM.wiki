@@ -43,7 +43,7 @@
 * Interface object
 * Framework for display selection: User.display_list
 * Roughed-out data display selection
-* Feature Roadmap update (10% done 4/7)
+* Feature Roadmap update (15% done 6/24)
 * Packages design (10% done 4/3)
 
 ## 0.5 Temperature/One-layer atmosphere
