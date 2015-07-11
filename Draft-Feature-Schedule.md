@@ -36,9 +36,9 @@
 
 ## 0.4 Dynamic updating
 * Polar data positioning correct: colspan bug (done 5/5/15)
-* AJAX Proof-of-concept (50% done 7/1)
+* AJAX Proof-of-concept (40% done 7/1/15)
 * Roughed-out AJAX
-* Start Button as single-step update
+* Start Button as single-step update (30% done 7/10/15)
 * Pause Button
 * Interface object
 * Framework for display selection: User.display_list
