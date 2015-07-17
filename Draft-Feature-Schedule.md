@@ -36,14 +36,14 @@
 
 ## 0.4 Dynamic updating
 * Polar data positioning correct: colspan bug (done 5/5/15)
+* Start Button as single-step update (30% done 7/10/15)
 * AJAX Proof-of-concept (40% done 7/1/15)
 * Roughed-out AJAX
-* Start Button as single-step update (30% done 7/10/15)
 * Pause Button
 * Interface object
 * Framework for display selection: User.display_list
 * Roughed-out data display selection
-* Feature Roadmap update (15% done 6/23)
+* Feature Roadmap update (25% done 7/16)
 * Packages design (10% done 4/3)
 
 ## 0.5 Temperature/One-layer atmosphere
@@ -59,6 +59,8 @@
 * Feature Roadmap update
 
 ## 0.6 Two-layer atmosphere
+* SQL Alchemy design
+* SQL Alchemy proof-of-concept
 * JSON save
 * JSON load
 * Exemplar temperature/pressure values to upper temperature arrays
