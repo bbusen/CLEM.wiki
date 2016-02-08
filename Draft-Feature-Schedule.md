@@ -52,7 +52,7 @@
 * Clone temperature layer giving surface and atmosphere temperature arrays
 * One atmosphere layer with albedo, specific heat, glow(), and temperature
 * Layer selection buttons
-* Graphic Design improvements (5% done 5/11/15)
+* Graphic Design improvements (55% done 2/8/16)
 * Upper atmosphere temperature design
 * Barometric pressure design
 * Temperature-based pressures loaded
