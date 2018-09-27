@@ -36,33 +36,32 @@
 
 ## 0.4 Dynamic updating
 * Polar data positioning correct: colspan bug (done 5/5/15)
+* File I/O Preliminary Design (65% done 9/18/18)
+* Feature Roadmap update (65% done 9/27/18)
 * Start Button as single-step update (30% done 7/10/15)
 * AJAX Proof-of-concept (50% done 9/19/18)
 * Roughed-out AJAX
 * Pause Button
 * Interface object
 * Framework for display selection: User.display_list
-* Roughed-out data display selection
-* Feature Roadmap update (60% done 9/27/18)
-* Packages design (40% done 9/18/18)
 
 ## 0.5 Temperature/One-layer atmosphere
 * Enhance shine() with specific heat for temperature changes (15% done 1/9/15)
 * glow() Method for radiative heat exchange
+* Packages design (40% done 9/18/18)
+* Roughed-out data display selection
 * Clone temperature layer giving surface and atmosphere temperature arrays
 * One atmosphere layer with albedo, specific heat, glow(), and temperature
-* Layer selection buttons
 * Graphic Design improvements (55% done 2/8/16)
 * Upper atmosphere temperature design
-* Barometric pressure design
 * Temperature-based pressures loaded
 * Feature Roadmap update
 
 ## 0.6 Two-layer atmosphere
-* SQL Alchemy design
-* SQL Alchemy proof-of-concept
 * JSON save
 * JSON load
+* Barometric pressure design
+* Layer selection buttons
 * Exemplar temperature/pressure values to upper temperature arrays
 * Barometric pressure selectable to display
 * convect() Method draft
@@ -73,3 +72,5 @@
 * 12-item Settings page with (3) checkboxes implemented
 
 Further features are tracked; the wiki shows three releases ahead.
+* SQL Alchemy design
+* SQL Alchemy proof-of-concept
