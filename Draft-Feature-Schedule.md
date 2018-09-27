@@ -22,7 +22,7 @@
 * Water albedo design
 * Water albedo vs. azimuth values ported from graph
 
-## 0.3 Web page with world map showing sunlight (done 4/7/15)
+## 0.3 Web page with world map showing per-region sunlight values (done 4/7/15)
 * Python-to-Web design
 * Water albedo as function of solar azimuth
 * Pre-Web prototype Feature Roadmap update
@@ -37,18 +37,19 @@
 ## 0.4 Dynamic updating
 * Polar data positioning correct: colspan bug (done 5/5/15)
 * File I/O Preliminary Design (65% done 9/18/18)
-* Feature Roadmap update (65% done 9/27/18)
+* Feature Roadmap update (70% done 9/27/18)
 * Start Button as single-step update (30% done 7/10/15)
 * AJAX Proof-of-concept (50% done 9/19/18)
+* Packages design (40% done 9/18/18)
 * Roughed-out AJAX
 * Pause Button
 * Interface object
 * Framework for display selection: User.display_list
 
 ## 0.5 Temperature/One-layer atmosphere
+* Port from CGI to Django framework
 * Enhance shine() with specific heat for temperature changes (15% done 1/9/15)
 * glow() Method for radiative heat exchange
-* Packages design (40% done 9/18/18)
 * Roughed-out data display selection
 * Clone temperature layer giving surface and atmosphere temperature arrays
 * One atmosphere layer with albedo, specific heat, glow(), and temperature
@@ -58,8 +59,6 @@
 * Feature Roadmap update
 
 ## 0.6 Two-layer atmosphere
-* JSON save
-* JSON load
 * Barometric pressure design
 * Layer selection buttons
 * Exemplar temperature/pressure values to upper temperature arrays
@@ -72,5 +71,7 @@
 * 12-item Settings page with (3) checkboxes implemented
 
 Further features are tracked; the wiki shows three releases ahead.
+* JSON save
+* JSON load
 * SQL Alchemy design
 * SQL Alchemy proof-of-concept
