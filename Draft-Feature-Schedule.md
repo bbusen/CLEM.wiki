@@ -39,7 +39,7 @@
 * File I/O Preliminary Design (65% done 9/18/18)
 * Feature Roadmap update (70% done 9/27/18)
 * Start Button as single-step update (30% done 7/10/15)
-* AJAX Proof-of-concept (70% done 9/28/18)
+* AJAX Proof-of-concept (85% done 10/3/18)
 * Packages design (40% done 9/18/18)
 * Roughed-out AJAX
 * Pause Button
