@@ -37,14 +37,14 @@
 ## 0.4 Dynamic updating
 * Polar data positioning correct: colspan bug (done 5/5/15)
 * File I/O Preliminary Design (done 6/11/19)
-* AJAX Reorientation (done 10/15/18)
-* Feature Roadmap update (75% done 6/11/19)
 * Start Button as single-step update (30% done 7/10/15)
+* AJAX Reorientation (done 10/15/18)
 * AJAX Proof-of-concept
-* Packages design (40% done 9/18/18)
 * Roughed-out AJAX
+* Modularization (50% done 6/11/19)
 * Pause Button
 * Interface object
+* Feature Roadmap update (80% done 6/11/19)
 
 ## 0.5 Temperature/One-layer atmosphere
 * Port from CGI to Django framework
