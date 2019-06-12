@@ -36,7 +36,7 @@
 
 ## 0.4 Dynamic updating
 * Polar data positioning correct: colspan bug (done 5/5/15)
-* File I/O Preliminary Design (65% done 9/18/18)
+* File I/O Preliminary Design (95% done 6/11/18)
 * Feature Roadmap update (70% done 9/27/18)
 * Start Button as single-step update (30% done 7/10/15)
 * AJAX Reorientation (Done 10/15/18)
