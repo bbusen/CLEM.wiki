@@ -37,7 +37,7 @@
 ## 0.4 Dynamic updating
 * Polar data positioning correct: colspan bug (done 5/5/15)
 * File I/O Preliminary Design (done 6/11/19)
-* Start Button as single-step update (30% done 7/10/15)
+* Start Button as single-step update (80% done 7/12/19)
 * AJAX Reorientation (done 10/15/18)
 * AJAX Proof-of-concept
 * Roughed-out AJAX
