@@ -44,7 +44,7 @@
 * Modularization (50% done 6/11/19)
 * Pause Button
 * Interface object
-* Feature Roadmap update (80% done 6/11/19)
+* Feature Roadmap update (done 7/22/19)
 
 ## 0.5 Temperature/One-layer atmosphere
 * Port from CGI to Django framework
