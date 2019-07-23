@@ -34,24 +34,24 @@
 * Data display typography design
 * Feature Roadmap update after web development
 
-## 0.4 Dynamic updating
+## 0.4 Restart project after four-year hiatus and dynamic updating
 * Polar data positioning correct: colspan bug (done 5/5/15)
-* File I/O Preliminary Design (done 6/11/19)
-* Start Button as single-step update (80% done 7/12/19)
 * AJAX Reorientation (done 10/15/18)
+* File I/O Preliminary Design (done 6/11/19)
+* Feature Roadmap update (done 7/22/19)
+* Reorient to project after four-year hiatus (70% done 7/22/19)
+* Modularization (50% done 6/11/19)
+* Start Button as single-step update (30% done 7/13/19)
 * AJAX Proof-of-concept
 * Roughed-out AJAX
-* Modularization (50% done 6/11/19)
 * Pause Button
-* Interface object
-* Feature Roadmap update (done 7/22/19)
 
 ## 0.5 Temperature/One-layer atmosphere
+* Interface object
 * Port from CGI to Django framework
 * Framework for display selection: User.display_list
 * Enhance shine() with specific heat for temperature changes (15% done 1/9/15)
 * glow() Method for radiative heat exchange
-* Roughed-out data display selection
 * Clone temperature layer giving surface and atmosphere temperature arrays
 * One atmosphere layer with albedo, specific heat, glow(), and temperature
 * Graphic Design improvements (55% done 2/8/16)
@@ -59,6 +59,7 @@
 * Feature Roadmap update
 
 ## 0.6 Two-layer atmosphere
+* Roughed-out data display selection
 * Barometric pressure design
 * Layer selection buttons
 * Exemplar temperature/pressure values to upper temperature arrays
@@ -67,10 +68,10 @@
 * Upper atmosphere temperature design
 * Two-layer atmosphere
 * Static snow cover with area tracking and albedo at poles
-* Display sun location
 * Feature Roadmap update
 
 Further features are tracked; the wiki shows three releases ahead.
+* Display sun location
 * JSON save
 * JSON load
 * SQL Alchemy design
